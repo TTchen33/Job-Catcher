@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-07
+# 📋 秋招雷达日报 · 2026-12-08
 
-> 自动抓取于 2026-12-07 17:13 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-08 19:28 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -9,15 +9,49 @@
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
 | 京东 | 132 | 132 | - |
-| 快手 | 255 | 255 | - |
+| 快手 | 253 | 253 | 1 |
 | 小红书 | 204 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 4 | - |
+| offerstar | 20 | 5 | 5 |
 
 ## 🆕 今日新增岗位
 
-本次成功抓取的来源中暂无新增目标岗位。首次运行仅建立基线；之后的检查会列出新发现的岗位。
+### 快手
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 资源管理工程师 | 技术 | - | - | 全职 | [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607) |
+
+### offerstar·容百集团
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 容百集团2027届校园招聘磷酸铁锂事业部专场 | - | 全国 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/5Zj-146NnJsPS3JOaW4u5w) |
+
+### offerstar·比亚迪-光伏&智慧物流团队专场
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 比亚迪2027届全球校园招聘 光伏&智慧物流团队专场（含内推码） | - | 深圳郑州+2 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/e4llA0-rh18KYn8r74zX-A) |
+
+### offerstar·比亚迪-汽车工程研究院专场
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 比亚迪2027届全球校园招聘 汽车工程研究院专场（含内推码） | 产品 | 深圳广州+2 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/KwH4TUcIL8wyxshvh8RJ8g) |
+
+### offerstar·比亚迪-汽车电子&底盘团队专场
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 比亚迪2027届全球校园招聘 汽车电子&底盘团队专场（含内推码） | - | 深圳西安+6 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/oWMD-wMlCG322_DY1UV51g) |
+
+### offerstar·浙江海港
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 梦启航 硬核港 | 浙江海港2027校园招聘启动啦！ | - | 全国 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/htA3l99cpzHeffbwy8SIjQ) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -339,7 +373,6 @@
 - AI Agent 全栈工程师-Agent 应用研发方向 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 供应链管理工程师-供应链方向 ｜ 电商、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】基础大模型算法工程师—强化学习方向 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 礼物特效设计师 ｜ 设计 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 大模型应用算法工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI调度工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 推荐模型算法工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -388,7 +421,6 @@
 - 平台产品经理-客服平台 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 大模型推理优化工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 平台产品经理-直播方向 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 策略运营-社区安全 ｜ 运营、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 策略运营-电商行业 ｜ 电商、运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据挖掘算法工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -414,7 +446,6 @@
 - 推荐大模型算法工程师-内容生态 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】多模态大模型算法工程师-Keye-【可灵AI专项】 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】大模型Agent算法工程师-短视频推荐方向 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 用户运营-直播公会运营 ｜ 运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 
 **小红书**
 
@@ -440,22 +471,6 @@
 - 仓配物流管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=b168e225-3034-4cac-8e3a-ea4aff372a67)
 - 质控管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=1502839e-a636-46a8-856f-071c2542f3b7)
 - HR培训生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=64fe882f-b4b6-4b8c-9931-7b336b18e818)
-
-**offerstar·中国煤炭科工**
-
-- 中国煤科2027届全球校园招聘正式启动 ｜ 产品 ｜ 全国 ｜ 11-26 `聚合` [查看](https://mp.weixin.qq.com/s/X7rI_JmDUH54ZNTFyL3MSQ)
-
-**offerstar·中核五公司**
-
-- 中核五公司2027届校园招聘全面启动 ｜  ｜ 上海全国 ｜ 11-26 `聚合` [查看](https://mp.weixin.qq.com/s/m9D-YwEXbWrYrznXvbhGIw)
-
-**offerstar·图拉斯**
-
-- 图拉斯拼多多团队2027届校园招聘 ｜ 运营 ｜ 深圳 ｜ 11-26 `聚合` [查看](https://mp.weixin.qq.com/s/PApVYEXyYpVNZkwzwAc53Q)
-
-**offerstar·深农集团**
-
-- 深农投2027届“A+计划”校园招聘正式启动！ ｜ 产品 ｜ 深圳全国 ｜ 11-26 `聚合` [查看](https://mp.weixin.qq.com/s/EH6N_F5jI_tipUrADslyEw)
 
 </details>
 
