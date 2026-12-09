@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-08
+# 📋 秋招雷达日报 · 2026-12-09
 
-> 自动抓取于 2026-12-08 19:28 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-09 20:09 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -9,49 +9,19 @@
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
 | 京东 | 132 | 132 | - |
-| 快手 | 253 | 253 | 1 |
+| 快手 | 253 | 253 | - |
 | 小红书 | 204 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 5 | 5 |
+| offerstar | 20 | 1 | 1 |
 
 ## 🆕 今日新增岗位
 
-### 快手
+### offerstar·海丰农商银行
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 资源管理工程师 | 技术 | - | - | 全职 | [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607) |
-
-### offerstar·容百集团
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 容百集团2027届校园招聘磷酸铁锂事业部专场 | - | 全国 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/5Zj-146NnJsPS3JOaW4u5w) |
-
-### offerstar·比亚迪-光伏&智慧物流团队专场
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 比亚迪2027届全球校园招聘 光伏&智慧物流团队专场（含内推码） | - | 深圳郑州+2 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/e4llA0-rh18KYn8r74zX-A) |
-
-### offerstar·比亚迪-汽车工程研究院专场
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 比亚迪2027届全球校园招聘 汽车工程研究院专场（含内推码） | 产品 | 深圳广州+2 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/KwH4TUcIL8wyxshvh8RJ8g) |
-
-### offerstar·比亚迪-汽车电子&底盘团队专场
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 比亚迪2027届全球校园招聘 汽车电子&底盘团队专场（含内推码） | - | 深圳西安+6 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/oWMD-wMlCG322_DY1UV51g) |
-
-### offerstar·浙江海港
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 梦启航 硬核港 | 浙江海港2027校园招聘启动啦！ | - | 全国 | 12-08new | 聚合 | [查看](https://mp.weixin.qq.com/s/htA3l99cpzHeffbwy8SIjQ) |
+| 海丰农商银行2027校园招聘公告 | - | 深圳汕尾 | 12-08 | 聚合 | [查看](https://mp.weixin.qq.com/s/hOWE4WoZtC6eVKAmoehH1Q) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -59,6 +29,8 @@
 
 **京东**
 
+- 医师（正骨方向） ｜ 一线专业方向 ｜  ｜ 2026-12-09 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2475)
+- 医技 ｜ 一线专业方向 ｜  ｜ 2026-12-09 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2451)
 - 技术产品经理 ｜ 产品 ｜  ｜ 2026-11-17 `产品方向` [查看](https://campus.jd.com/#/jobs?reqId=2385)
 - 物流规划与实施 ｜ 采销与物流方向 ｜  ｜ 2026-11-17 `采销与物流方向` [查看](https://campus.jd.com/#/jobs?reqId=2358)
 - 前端开发工程师 ｜ 技术方向 ｜  ｜ 2026-11-17 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2364)
@@ -74,10 +46,8 @@
 - 药房管理储备 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2460)
 - 算法工程师-数据挖掘 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2379)
 - 数据应用工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2378)
-- 医师（正骨方向） ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2475)
 - 医师（医美方向） ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2479)
 - 医师（口腔方向） ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2478)
-- 医技 ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2451)
 - 客服管理储备 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2457)
 - 客服运营 ｜ 运营 ｜  ｜ 2026-07-28 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2486)
 - 解决方案 ｜ 产品方向 ｜  ｜ 2026-07-23 `产品方向` [查看](https://campus.jd.com/#/jobs?reqId=2389)
@@ -212,6 +182,7 @@
 - AI应用服务端开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据PDE工程师-数据产品方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- 资源管理工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 策略产品经理-社区治理 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 大模型应用算法工程师-安全方向 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 销售运营-分析方向 ｜ 运营、市场 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
