@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "initialized": false,
   "target_cities": [
     "香港",
@@ -16,6 +16,6 @@
   },
   "errors": {},
   "fetched": 618,
-  "matching": 405,
-  "new_matching": 0
+  "matching": 404,
+  "new_matching": 2
 }
