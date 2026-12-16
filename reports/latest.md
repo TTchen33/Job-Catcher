@@ -1,6 +1,6 @@
 # 📋 秋招雷达日报 · 2026-12-16
 
-> 自动抓取于 2026-12-16 03:55 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-16 19:58 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -13,21 +13,33 @@
 | 小红书 | 205 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 2 | 2 |
+| offerstar | 20 | 4 | 4 |
 
 ## 🆕 今日新增岗位
 
-### offerstar·思锐光学
+### offerstar·上海黄金交易所
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 思锐光学2027年校园招聘 | 电商 | 深圳 | 12-15 | 聚合 | [查看](https://mp.weixin.qq.com/s/MaRYEexESPpaFeqWUsLCSA) |
+| 上海黄金交易所及下属子公司2027年度校园招聘公告 | - | 上海深圳 | 12-16new | 聚合 | [查看](https://www.sge.com.cn/gyjjs/rczp/10007706?sessionid) |
 
-### offerstar·昂纳科技
+### offerstar·河南投资集团
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 校招丨昂纳科技2027届校招岗位详情 | - | 深圳 | 12-15 | 聚合 | [查看](https://mp.weixin.qq.com/s/2lwuUMN1FYMWrV-Ujh4A4w) |
+| 河南投资集团2027届校园招聘正式启动 | 运营 | 全国上海+1 | 12-16new | 聚合 | [查看](https://mp.weixin.qq.com/s/YiW8OJhGu-kGivSKVvj30w) |
+
+### offerstar·深圳市南山区公办中小学
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 深圳市南山区公办中小学2026年下半年面向2027年应届毕业生公开招聘教师公告 | - | 深圳 | 12-16new | 聚合 | [查看](https://www.qgsydw.com/qgsydw/recruit/insrecruit/20261214/231194.html) |
+
+### offerstar·深圳福田深通村镇银行
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 深圳福田深通村镇银行2027校园招聘火热进行中 | - | 深圳 | 12-16new | 聚合 | [查看](https://mp.weixin.qq.com/s/41IrSsS1OcLXyzaVFRBytw?scene=1&click_id=1537887041) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -189,13 +201,13 @@
 - 数据分析师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI应用服务端开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据PDE工程师-数据产品方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 平台产品经理-商业产品 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI产品经理-导购方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 财务BP ｜ 职能 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据引擎内核研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】数据引擎内核研发工程师 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 资源管理工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 销售运营-分析方向 ｜ 运营、市场 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 平台产品经理-企业效能 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
