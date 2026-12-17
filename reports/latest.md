@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-16
+# 📋 秋招雷达日报 · 2026-12-17
 
-> 自动抓取于 2026-12-16 19:58 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-17 14:46 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -9,7 +9,7 @@
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
 | 京东 | 133 | 133 | - |
-| 快手 | 250 | 250 | - |
+| 快手 | 248 | 248 | - |
 | 小红书 | 205 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
@@ -17,29 +17,29 @@
 
 ## 🆕 今日新增岗位
 
-### offerstar·上海黄金交易所
+### offerstar·xTool
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 上海黄金交易所及下属子公司2027年度校园招聘公告 | - | 上海深圳 | 12-16new | 聚合 | [查看](https://www.sge.com.cn/gyjjs/rczp/10007706?sessionid) |
+| xTool 2027 校园招聘进度播报 | 产品、运营 | 深圳 | 12-17new | 聚合 | [查看](https://www.xiaohongshu.com/explore/6b209e84000000000b03bbf3?xsec_token=CBSIELwVEVQgqgqvhBYdx5SVK8_QtXJKLJZjXX2o3AtVk=&amp;xsec_source=app_share) |
 
-### offerstar·河南投资集团
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 河南投资集团2027届校园招聘正式启动 | 运营 | 全国上海+1 | 12-16new | 聚合 | [查看](https://mp.weixin.qq.com/s/YiW8OJhGu-kGivSKVvj30w) |
-
-### offerstar·深圳市南山区公办中小学
+### offerstar·河南新宁现代物流
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 深圳市南山区公办中小学2026年下半年面向2027年应届毕业生公开招聘教师公告 | - | 深圳 | 12-16new | 聚合 | [查看](https://www.qgsydw.com/qgsydw/recruit/insrecruit/20261214/231194.html) |
+| 河南新宁现代物流股份有限公司2027届校园招聘公告 | - | 全国 | 12-17new | 聚合 | [查看](https://mp.weixin.qq.com/s/VLpMcHnb8rK4Q2G-as8UnA) |
 
-### offerstar·深圳福田深通村镇银行
+### offerstar·百胜辉煌
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 深圳福田深通村镇银行2027校园招聘火热进行中 | - | 深圳 | 12-16new | 聚合 | [查看](https://mp.weixin.qq.com/s/41IrSsS1OcLXyzaVFRBytw?scene=1&click_id=1537887041) |
+| 百胜辉煌2027届校园招聘 | 产品、运营、电商 | 合肥全国 | 12-17new | 聚合 | [查看](https://mp.weixin.qq.com/s/Yp4ibxVXuRsb6PsvyfUqGg) |
+
+### offerstar·豫能控股
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 河南豫能控股股份有限公司2027届校园招聘公告 | - | 全国安阳+1 | 12-17new | 聚合 | [查看](https://mp.weixin.qq.com/s/yRnkIz-wmY_DfIHjqSvOSg) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -199,8 +199,8 @@
 - UI设计师 ｜ 设计 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据科学家 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据分析师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- AI应用服务端开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据PDE工程师-数据产品方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- 用户产品经理 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 平台产品经理-商业产品 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -223,7 +223,6 @@
 - 中间件研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 内容运营 ｜ 运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】AIOps自主进化研究员 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 用户产品经理 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据分析师-风控治理方向 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】AI Infra研发工程师 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 智能媒体处理研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -271,7 +270,6 @@
 - 多模态内容理解算法工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】用户画像算法工程师 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 交互设计师 ｜ 设计 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 平台产品经理-增长平台 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 策略运营-分析 ｜ 运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】系统研发工程师-分布式存储方向 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】大模型推理/训练优化工程师 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
