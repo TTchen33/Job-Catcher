@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-18
+# 📋 秋招雷达日报 · 2026-12-19
 
-> 自动抓取于 2026-12-18 14:00 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-19 13:49 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -9,25 +9,25 @@
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
 | 京东 | 133 | 133 | - |
-| 快手 | 249 | 249 | 1 |
+| 快手 | 249 | 249 | - |
 | 小红书 | 206 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 1 | 1 |
+| offerstar | 20 | 2 | 2 |
 
 ## 🆕 今日新增岗位
 
-### 快手
+### offerstar·南外集团文华学校
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 商业分析师 | - | - | - | 全职 | [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607) |
+| 南外文华面向2027应届毕业生公开招聘教师 | - | 深圳 | 12-19new | 聚合 | [查看](https://mp.weixin.qq.com/s/_3diOOE8ISRkZpWxwXrFQg) |
 
-### offerstar·中国大地保险
+### offerstar·深圳证券信息有限公司
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 中国大地保险2027校园招聘火热进行中 | 产品 | 全国北京+2 | 12-18new | 聚合 | [查看](https://mp.weixin.qq.com/s/mtN_ZOiZDmCQbNzV2Dy5ZA) |
+| 深圳证券信息有限公司2027年人员招聘启事 | - | 深圳 | 12-19new | 聚合 | [查看](https://mp.weixin.qq.com/s/R80-RFe15htQK3zXJoWTAg) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -191,6 +191,7 @@
 - 风险策略工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- 商业分析师 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 用户产品经理 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 平台产品经理-商业产品 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
