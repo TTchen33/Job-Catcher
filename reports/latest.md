@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-22
+# 📋 秋招雷达日报 · 2026-12-23
 
-> 自动抓取于 2026-12-22 15:10 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-23 14:45 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -9,31 +9,43 @@
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
 | 京东 | 133 | 133 | - |
-| 快手 | 251 | 251 | 1 |
+| 快手 | 251 | 251 | - |
 | 小红书 | 202 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 2 | 2 |
+| offerstar | 20 | 5 | 5 |
 
 ## 🆕 今日新增岗位
 
-### 快手
+### offerstar·SparkX
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 用户体验运营 | 运营 | - | - | 全职 | [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607) |
+| SparkX2027届校园招聘进行中！ | 产品、运营 | 上海深圳 | 12-23new | 聚合 | [查看](https://www.xiaohongshu.com/explore/6b250c82000000001600976d?xsec_token=CBQ8_8i0nFalSweiuxiwQCSYb99RWu5Zhns6shbJmEPOA=&amp;xsec_source=app_share) |
 
-### offerstar·中国铁建昆仑投资集团
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 中国铁建昆仑投资集团有限公司2027届高校毕业生招聘公告 | 运营 | 全国 | 12-22new | 聚合 | [查看](https://www.snhrm.com/news/2133448926490103810) |
-
-### offerstar·神火集团
+### offerstar·卓越教育
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 神火集团2027年招聘公告 | - | 全国 | 12-22new | 聚合 | [查看](https://mp.weixin.qq.com/s/CdGyWPnkkRqVdlPY2Z9YAQ) |
+| 卓越教育2027秋季校招宣讲会研后专场行程预告（12月22日–12月29日） | - | 广州深圳+6 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/aBAV-Hi0cpN9Q7zlYTXBNA) |
+
+### offerstar·南科大附属实验学校
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 招聘公告 | 南科大附属实验学校2026年下半年面向2027年应届毕业生公开招聘在编教师的公告 | - | 深圳 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/Vd-1f9bVVB-d9tin8hPyVA) |
+
+### offerstar·双胞胎集团
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 双胞胎集团2027届校招空宣研后专场来啦！ | - | 全国 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/JK7jB_R48pIFKoJC5u2iEA) |
+
+### offerstar·康冠科技
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 康冠科技2027届秋招研后线上专场 | - | 深圳惠州 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/JDdBFKTqJ4s9AraYb5n-cQ) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -194,6 +206,8 @@
 - 数据科学家 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据分析师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据PDE工程师-数据产品方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- 财务BP ｜ 职能 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- 用户体验运营 ｜ 运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 大模型应用算法工程师-安全方向 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 风险策略工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -203,7 +217,6 @@
 - HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 平台产品经理-商业产品 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI产品经理-导购方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 财务BP ｜ 职能 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据引擎内核研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】数据引擎内核研发工程师 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 资源管理工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
