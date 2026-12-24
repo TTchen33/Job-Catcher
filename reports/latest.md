@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-23
+# 📋 秋招雷达日报 · 2026-12-24
 
-> 自动抓取于 2026-12-23 14:45 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-24 14:54 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -8,44 +8,62 @@
 
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
-| 京东 | 133 | 133 | - |
+| 京东 | 134 | 134 | - |
 | 快手 | 251 | 251 | - |
 | 小红书 | 202 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 5 | 5 |
+| offerstar | 20 | 10 | 8 |
 
 ## 🆕 今日新增岗位
 
-### offerstar·SparkX
+### offerstar·优益优教育
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| SparkX2027届校园招聘进行中！ | 产品、运营 | 上海深圳 | 12-23new | 聚合 | [查看](https://www.xiaohongshu.com/explore/6b250c82000000001600976d?xsec_token=CBQ8_8i0nFalSweiuxiwQCSYb99RWu5Zhns6shbJmEPOA=&amp;xsec_source=app_share) |
+| 优益优教育集团2027届秋招补录开启 | - | 全国 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/i0LRGq0wFBr2md4kbRp37g) |
 
-### offerstar·卓越教育
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 卓越教育2027秋季校招宣讲会研后专场行程预告（12月22日–12月29日） | - | 广州深圳+6 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/aBAV-Hi0cpN9Q7zlYTXBNA) |
-
-### offerstar·南科大附属实验学校
+### offerstar·山东黄金集团
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 招聘公告 | 南科大附属实验学校2026年下半年面向2027年应届毕业生公开招聘在编教师的公告 | - | 深圳 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/Vd-1f9bVVB-d9tin8hPyVA) |
+| 山东黄金集团2027秋季校园招聘公告 | - | 济南全国 | 12-24new | 聚合 | [查看](http://gzw.shandong.gov.cn/articles/ch00223/202612/d88f2a5f-3615-4568-907e-ce63ce75b80b.html) |
 
-### offerstar·双胞胎集团
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 双胞胎集团2027届校招空宣研后专场来啦！ | - | 全国 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/JK7jB_R48pIFKoJC5u2iEA) |
-
-### offerstar·康冠科技
+### offerstar·广东实验中学
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 康冠科技2027届秋招研后线上专场 | - | 深圳惠州 | 12-23new | 聚合 | [查看](https://mp.weixin.qq.com/s/JDdBFKTqJ4s9AraYb5n-cQ) |
+| 广东实验中学深圳学校2026年12月面向2027年应届毕业生公开招聘教师公告 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/QunJC1fRx-oMwveQ0FKIgg) |
+
+### offerstar·桃李未来
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 桃李未来2027届教师岗春招提前批启动 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/TujJhYSsT-sktlCVxGBuew) |
+
+### offerstar·深圳大学附属教育集团外国语中学
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 深大附外2026年下半年面向2027年应届毕业生公开招聘在编教师 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/KJujiw-nndNLwIYmOUABUA) |
+
+### offerstar·深圳高级中学
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 深圳市高级中学高中园2026年12月面向2027年应届毕业生公开招聘教师 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/PA6e2wNb33E4vVmzfUeB3Q) |
+
+### offerstar·邦德激光
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 邦德激光2027届校招｜年末冲刺，抢占心动的Offer！ | - | 全国济南 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/T370Ykdfk5g9ZCq8oaBIlQ) |
+
+### offerstar·陕西西北有色矿产资源集团
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 陕西西北有色矿产资源集团股份有限公司2027年度招聘公告 | - | 全国 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/YDXeFPKfe-etS4RapNa2Ew) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -93,6 +111,7 @@
 - 物流方向 ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2344)
 - 技术方向-AI Infra ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2347)
 - 技术方向-具身智能与机器人开发 ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2348)
+- 法务支持 ｜ 一线职能方向 ｜  ｜ 2026-12-24 `一线职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2496)
 - 技术支持工程师 ｜ 一线专业方向 ｜  ｜ 2026-12-14 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2481)
 - 战略 ｜ 职能方向 ｜  ｜ 2026-11-17 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2425)
 - 客户运营 ｜ 运营 ｜  ｜ 2026-11-10 `一线销售方向` [查看](https://campus.jd.com/#/jobs?reqId=2466)
@@ -206,11 +225,11 @@
 - 数据科学家 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据分析师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据PDE工程师-数据产品方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 财务BP ｜ 职能 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 用户体验运营 ｜ 运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 大模型应用算法工程师-安全方向 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 风险策略工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 商业分析师 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 用户产品经理 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -465,6 +484,14 @@
 - 仓配物流管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=b168e225-3034-4cac-8e3a-ea4aff372a67)
 - 质控管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=1502839e-a636-46a8-856f-071c2542f3b7)
 - HR培训生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=64fe882f-b4b6-4b8c-9931-7b336b18e818)
+
+**offerstar·卓越教育**
+
+- 卓越教育2027秋季校招宣讲会研后专场行程预告（12月22日–12月29日） ｜  ｜ 广州深圳+6 ｜ 12-23 `聚合` [查看](https://mp.weixin.qq.com/s/aBAV-Hi0cpN9Q7zlYTXBNA)
+
+**offerstar·南科大附属实验学校**
+
+- 招聘公告 | 南科大附属实验学校2026年下半年面向2027年应届毕业生公开招聘在编教师的公告 ｜  ｜ 深圳 ｜ 12-23 `聚合` [查看](https://mp.weixin.qq.com/s/Vd-1f9bVVB-d9tin8hPyVA)
 
 </details>
 
