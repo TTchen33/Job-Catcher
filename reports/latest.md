@@ -1,6 +1,6 @@
-# 📋 秋招雷达日报 · 2026-12-24
+# 📋 秋招雷达日报 · 2026-12-25
 
-> 自动抓取于 2026-12-24 14:54 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-25 15:12 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
 
@@ -8,62 +8,32 @@
 
 | 公司 | 抓取岗位总数 | 命中方向 | 今日新增 |
 |------|------------|---------|---------|
-| 京东 | 134 | 134 | - |
+| 京东 | 91 | 91 | - |
 | 快手 | 251 | 251 | - |
-| 小红书 | 202 | 15 | - |
+| 小红书 | 203 | 15 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 10 | 8 |
+| offerstar | 20 | 3 | 3 |
 
 ## 🆕 今日新增岗位
-
-### offerstar·优益优教育
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 优益优教育集团2027届秋招补录开启 | - | 全国 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/i0LRGq0wFBr2md4kbRp37g) |
 
 ### offerstar·山东黄金集团
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 山东黄金集团2027秋季校园招聘公告 | - | 济南全国 | 12-24new | 聚合 | [查看](http://gzw.shandong.gov.cn/articles/ch00223/202612/d88f2a5f-3615-4568-907e-ce63ce75b80b.html) |
+| 心怀山海 产金报国 山东黄金集团2027校园招聘 | - | 济南全国 | 12-25new | 聚合 | [查看](https://mp.weixin.qq.com/s/dSZnkjlIiA6uNEPNOjmrwg) |
 
-### offerstar·广东实验中学
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 广东实验中学深圳学校2026年12月面向2027年应届毕业生公开招聘教师公告 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/QunJC1fRx-oMwveQ0FKIgg) |
-
-### offerstar·桃李未来
+### offerstar·村田中国
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 桃李未来2027届教师岗春招提前批启动 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/TujJhYSsT-sktlCVxGBuew) |
+| 村田中国2027校园招聘 | 产品、运营 | 上海深圳 | 12-25new | 聚合 | [查看](https://mp.weixin.qq.com/s/Nciy5fDYu2FKUsu-QrWfOQ) |
 
-### offerstar·深圳大学附属教育集团外国语中学
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 深大附外2026年下半年面向2027年应届毕业生公开招聘在编教师 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/KJujiw-nndNLwIYmOUABUA) |
-
-### offerstar·深圳高级中学
+### offerstar·深圳市罗湖区教育局
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 深圳市高级中学高中园2026年12月面向2027年应届毕业生公开招聘教师 | - | 深圳 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/PA6e2wNb33E4vVmzfUeB3Q) |
-
-### offerstar·邦德激光
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 邦德激光2027届校招｜年末冲刺，抢占心动的Offer！ | - | 全国济南 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/T370Ykdfk5g9ZCq8oaBIlQ) |
-
-### offerstar·陕西西北有色矿产资源集团
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 陕西西北有色矿产资源集团股份有限公司2027年度招聘公告 | - | 全国 | 12-24new | 聚合 | [查看](https://mp.weixin.qq.com/s/YDXeFPKfe-etS4RapNa2Ew) |
+| 罗湖教育面向2027年应届毕业生公开招聘教师129名 | - | 深圳 | 12-25new | 聚合 | [查看](https://mp.weixin.qq.com/s/AU8VlzzTEH_VPcFGCNq0FA) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -84,17 +54,13 @@
 - 营业部/集配站站长 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2452)
 - 市场营销 ｜ 市场与商务方向 ｜  ｜ 2026-07-23 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2402)
 - 客户体验提升 ｜ 运营方向 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2396)
-- 机械工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2366)
 - 药房管理储备 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2460)
-- 算法工程师-数据挖掘 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2379)
 - 数据应用工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2378)
 - 医师（医美方向） ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2479)
 - 医师（口腔方向） ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2478)
 - 客服管理储备 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2457)
 - 客服运营 ｜ 运营 ｜  ｜ 2026-07-28 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2486)
 - 解决方案 ｜ 产品方向 ｜  ｜ 2026-07-23 `产品方向` [查看](https://campus.jd.com/#/jobs?reqId=2389)
-- 商业分析 ｜ 市场与商务方向 ｜  ｜ 2026-07-23 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2403)
-- 商务拓展（金融） ｜ 保险及金融方向 ｜  ｜ 2026-07-23 `保险及金融方向` [查看](https://campus.jd.com/#/jobs?reqId=2442)
 - 采销（电商运营） ｜ 运营 ｜  ｜ 2026-08-07 `采销与物流方向` [查看](https://campus.jd.com/#/jobs?reqId=2341)
 - 产品运营 ｜ 产品 ｜  ｜ 2026-07-24 `产品方向` [查看](https://campus.jd.com/#/jobs?reqId=2387)
 - 平台运营 ｜ 运营 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2391)
@@ -102,11 +68,8 @@
 - 产研项目管理 ｜ 产品方向 ｜  ｜ 2026-07-23 `产品方向` [查看](https://campus.jd.com/#/jobs?reqId=2388)
 - 测试开发工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2383)
 - 算法工程师-具身智能 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2380)
-- 数据开发工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2377)
 - 算法工程师-多模态大模型 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2342)
 - 算法工程师-机器学习 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2371)
-- 硬件测试工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2369)
-- 嵌入式技术工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2367)
 - 供应链规划 ｜ 采销与物流方向 ｜  ｜ 2026-07-24 `采销与物流方向` [查看](https://campus.jd.com/#/jobs?reqId=2356)
 - 物流方向 ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2344)
 - 技术方向-AI Infra ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2347)
@@ -118,18 +81,15 @@
 - 现场保障 ｜ 一线专业方向 ｜  ｜ 2026-10-28 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2520)
 - 航空维修 ｜ 一线专业方向 ｜  ｜ 2026-10-28 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2519)
 - 航空签派 ｜ 一线专业方向 ｜  ｜ 2026-10-28 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2518)
-- 航空职能 ｜ 工程方向 ｜  ｜ 2026-10-27 `工程方向` [查看](https://campus.jd.com/#/jobs?reqId=2434)
 - 服务咨询（听力师方向） ｜ 一线专业方向 ｜  ｜ 2026-10-22 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2511)
 - 服务咨询（体检方向） ｜ 一线专业方向 ｜  ｜ 2026-10-22 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2512)
 - 设备维养工程师 ｜ 一线专业方向 ｜  ｜ 2026-10-20 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2483)
 - 财务结算 ｜ 一线职能方向 ｜  ｜ 2026-08-17 `一线职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2472)
 - 保险服务 ｜ 一线职能方向 ｜  ｜ 2026-09-17 `一线职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2508)
-- 人力资源（专业方向） ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2355)
 - 门店运营 ｜ 运营 ｜  ｜ 2026-08-17 `一线销售方向` [查看](https://campus.jd.com/#/jobs?reqId=2467)
 - 招标采购 ｜ 电商、职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2424)
 - 大客户销售 ｜ 市场与商务方向 ｜  ｜ 2026-07-23 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2405)
 - 创意设计师 ｜ 设计方向 ｜  ｜ 2026-07-23 `设计方向` [查看](https://campus.jd.com/#/jobs?reqId=2413)
-- 电气工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2365)
 - 店长储备 ｜ 基层管理方向 ｜  ｜ 2026-08-22 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2455)
 - 家政运营 ｜ 运营 ｜  ｜ 2026-08-22 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2498)
 - 用户运营 ｜ 运营 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2392)
@@ -138,64 +98,31 @@
 - 电话销售 ｜ 一线销售方向 ｜  ｜ 2026-08-17 `一线销售方向` [查看](https://campus.jd.com/#/jobs?reqId=2469)
 - 健康管理师 ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2497)
 - 护理 ｜ 一线专业方向 ｜  ｜ 2026-08-17 `一线专业方向` [查看](https://campus.jd.com/#/jobs?reqId=2476)
-- 人事运营 ｜ 运营 ｜  ｜ 2026-08-17 `一线职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2470)
 - 医生经纪人 ｜ 一线销售方向 ｜  ｜ 2026-08-17 `一线销售方向` [查看](https://campus.jd.com/#/jobs?reqId=2465)
 - 保险理赔 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2462)
 - 园区经理（物业方向） ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2459)
 - 客服支持储备 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2458)
 - 门店督导 ｜ 基层管理方向 ｜  ｜ 2026-08-17 `基层管理方向` [查看](https://campus.jd.com/#/jobs?reqId=2456)
 - 采销（线下业态） ｜ 采销 ｜  ｜ 2026-08-17 `一线销售方向` [查看](https://campus.jd.com/#/jobs?reqId=2449)
-- 商家运营 ｜ 运营 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2395)
-- 无人机研发工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2368)
 - 商务拓展 ｜ 市场与商务方向 ｜  ｜ 2026-07-23 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2406)
-- 金融策略 ｜ 保险及金融方向 ｜  ｜ 2026-07-28 `保险及金融方向` [查看](https://campus.jd.com/#/jobs?reqId=2489)
-- 法务 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2414)
 - 数据分析 ｜ 市场与商务方向 ｜  ｜ 2026-07-23 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2404)
 - 渠道销售 ｜ 市场与商务方向 ｜  ｜ 2026-07-28 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2488)
 - 营销运营 ｜ 运营 ｜  ｜ 2026-07-28 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2487)
-- 服务运营 ｜ 运营 ｜  ｜ 2026-07-28 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2485)
 - 项目与流程管理 ｜ 运营方向 ｜  ｜ 2026-07-28 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2484)
 - 医院经营（健康） ｜ 健康方向 ｜  ｜ 2026-07-28 `健康方向` [查看](https://campus.jd.com/#/jobs?reqId=2447)
 - 门店运营（健康） ｜ 运营 ｜  ｜ 2026-07-23 `健康方向` [查看](https://campus.jd.com/#/jobs?reqId=2446)
 - 医务 ｜ 健康方向 ｜  ｜ 2026-07-23 `健康方向` [查看](https://campus.jd.com/#/jobs?reqId=2445)
 - 医生运营（健康） ｜ 运营 ｜  ｜ 2026-07-23 `健康方向` [查看](https://campus.jd.com/#/jobs?reqId=2444)
-- 金融产品经理 ｜ 产品 ｜  ｜ 2026-07-27 `保险及金融方向` [查看](https://campus.jd.com/#/jobs?reqId=2443)
-- 核保 ｜ 保险及金融方向 ｜  ｜ 2026-07-23 `保险及金融方向` [查看](https://campus.jd.com/#/jobs?reqId=2438)
-- 精算师 ｜ 保险及金融方向 ｜  ｜ 2026-07-23 `保险及金融方向` [查看](https://campus.jd.com/#/jobs?reqId=2437)
-- 金融风控 ｜ 保险及金融方向 ｜  ｜ 2026-07-23 `保险及金融方向` [查看](https://campus.jd.com/#/jobs?reqId=2436)
-- 食品研发 ｜ 工程方向 ｜  ｜ 2026-07-27 `工程方向` [查看](https://campus.jd.com/#/jobs?reqId=2435)
-- 工程技术 ｜ 工程方向 ｜  ｜ 2026-07-23 `工程方向` [查看](https://campus.jd.com/#/jobs?reqId=2429)
-- 工程项目管理 ｜ 工程方向 ｜  ｜ 2026-07-23 `工程方向` [查看](https://campus.jd.com/#/jobs?reqId=2428)
 - 公共事务 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2426)
-- 物业管理 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2423)
-- 行政 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2422)
 - 资金管理 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2421)
-- 税务 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2420)
-- 审计 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2419)
-- 会计 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2418)
 - 财务经营分析 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2417)
-- 风控 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2416)
-- 合规 ｜ 职能方向 ｜  ｜ 2026-07-23 `职能方向` [查看](https://campus.jd.com/#/jobs?reqId=2415)
-- 用户研究 ｜ 设计方向 ｜  ｜ 2026-07-23 `设计方向` [查看](https://campus.jd.com/#/jobs?reqId=2412)
-- 交互设计师 ｜ 设计方向 ｜  ｜ 2026-07-23 `设计方向` [查看](https://campus.jd.com/#/jobs?reqId=2411)
 - 销售运营 ｜ 运营 ｜  ｜ 2026-07-23 `市场与商务方向` [查看](https://campus.jd.com/#/jobs?reqId=2409)
-- 视觉设计师 ｜ 设计方向 ｜  ｜ 2026-07-23 `设计方向` [查看](https://campus.jd.com/#/jobs?reqId=2410)
 - 算法工程师-语言大模型 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2370)
-- 线下业态规划运营 ｜ 运营 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2399)
-- 内容运营 ｜ 运营 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2393)
 - 广告运营 ｜ 运营 ｜  ｜ 2026-07-23 `运营方向` [查看](https://campus.jd.com/#/jobs?reqId=2394)
 - 物流产品服务 ｜ 产品 ｜  ｜ 2026-07-23 `产品方向` [查看](https://campus.jd.com/#/jobs?reqId=2390)
-- 技术运维工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2384)
-- 安全工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2382)
-- 算法工程师-无人机导航控制 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2454)
-- 算法工程师-运筹优化 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2374)
 - 算法工程师-搜索/推荐/广告 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2381)
 - 供应链运营 ｜ 运营 ｜  ｜ 2026-07-23 `采销与物流方向` [查看](https://campus.jd.com/#/jobs?reqId=2357)
-- 算法工程师-语音/音频大模型 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2376)
 - 算法工程师-AI Infra ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2375)
-- 算法工程师-视觉算法与数据交付 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2373)
-- 算法工程师-自动驾驶 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2372)
-- 移动端开发工程师 ｜ 技术方向 ｜  ｜ 2026-07-23 `技术方向` [查看](https://campus.jd.com/#/jobs?reqId=2363)
 - 综合方向 ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2343)
 - 产品方向 ｜ 产品 ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2345)
 - 技术方向-大语言模型 ｜ TET ｜  ｜ 2026-08-04 `TET` [查看](https://campus.jd.com/#/jobs?reqId=2350)
@@ -484,14 +411,6 @@
 - 仓配物流管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=b168e225-3034-4cac-8e3a-ea4aff372a67)
 - 质控管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=1502839e-a636-46a8-856f-071c2542f3b7)
 - HR培训生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=64fe882f-b4b6-4b8c-9931-7b336b18e818)
-
-**offerstar·卓越教育**
-
-- 卓越教育2027秋季校招宣讲会研后专场行程预告（12月22日–12月29日） ｜  ｜ 广州深圳+6 ｜ 12-23 `聚合` [查看](https://mp.weixin.qq.com/s/aBAV-Hi0cpN9Q7zlYTXBNA)
-
-**offerstar·南科大附属实验学校**
-
-- 招聘公告 | 南科大附属实验学校2026年下半年面向2027年应届毕业生公开招聘在编教师的公告 ｜  ｜ 深圳 ｜ 12-23 `聚合` [查看](https://mp.weixin.qq.com/s/Vd-1f9bVVB-d9tin8hPyVA)
 
 </details>
 
