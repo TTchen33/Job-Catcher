@@ -1,8 +1,14 @@
-# 📋 秋招雷达日报 · 2026-12-25
+# 📋 秋招雷达日报 · 2026-12-26
 
-> 自动抓取于 2026-12-25 15:12 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
+> 自动抓取于 2026-12-26 14:54 ｜ 关注方向：不限岗位方向 ｜ 目标城市：香港、深圳
 
 > 地点为空、全国或多地的岗位也会保留，需在官网确认是否开放香港或深圳。
+
+## ⚠️ 抓取异常
+
+- 小红书：ConnectionError: HTTPSConnectionPool(host='job.xiaohongshu.com', port=443): Max retries exceeded with url: /websiterecruit/position/pageQueryPosition (Caused by ReadTimeoutError("HTTPSConnectionPool(host='job.xiaohongshu.com', port=443): Read timed out. (read timeout=20)"))
+
+这些来源本次未完成检查，不能据此判断没有新增岗位。
 
 ## 📊 今日总览
 
@@ -10,30 +16,42 @@
 |------|------------|---------|---------|
 | 京东 | 91 | 91 | - |
 | 快手 | 251 | 251 | - |
-| 小红书 | 203 | 15 | - |
+| 小红书 | 失败 | 0 | - |
 | 拼多多 | 10 | 4 | - |
 | 淘宝 | 0 | 0 | - |
-| offerstar | 20 | 3 | 3 |
+| offerstar | 20 | 6 | 5 |
 
 ## 🆕 今日新增岗位
 
-### offerstar·山东黄金集团
+### offerstar·东北师范大学附属中学深圳学校
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 心怀山海 产金报国 山东黄金集团2027校园招聘 | - | 济南全国 | 12-25new | 聚合 | [查看](https://mp.weixin.qq.com/s/dSZnkjlIiA6uNEPNOjmrwg) |
+| 东北师范大学附属中学深圳学校2026年12月面向2027年应届毕业生公开招聘教师公告 | - | 深圳 | 12-26new | 聚合 | [查看](https://mp.weixin.qq.com/s/Hd5zxec0tI_v8bgJvdLVQw) |
 
-### offerstar·村田中国
-
-| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
-|---------|------|------|---------|------|------|
-| 村田中国2027校园招聘 | 产品、运营 | 上海深圳 | 12-25new | 聚合 | [查看](https://mp.weixin.qq.com/s/Nciy5fDYu2FKUsu-QrWfOQ) |
-
-### offerstar·深圳市罗湖区教育局
+### offerstar·中建八局华中公司
 
 | 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
 |---------|------|------|---------|------|------|
-| 罗湖教育面向2027年应届毕业生公开招聘教师129名 | - | 深圳 | 12-25new | 聚合 | [查看](https://mp.weixin.qq.com/s/AU8VlzzTEH_VPcFGCNq0FA) |
+| 中建八局华中公司2027届冬季校园招聘火热开启！ | - | 武汉全国 | 12-26new | 聚合 | [查看](https://mp.weixin.qq.com/s/Q-BYoaNXtMFLQjMOcb_p5w) |
+
+### offerstar·深圳市龙岗区教育局
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 深圳市龙岗区教育局2026年下半年深圳定点面向2027年应届毕业生公开招聘教师公告 | - | 深圳 | 12-26new | 聚合 | [查看](https://www.lg.gov.cn/xxgk/zwgk/rsxx/ryzp/content/post_13126827.html) |
+
+### offerstar·湖北宏泰集团
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 湖北宏泰集团总部社会招聘及2027年校园招聘同步启动 | - | 全国武汉 | 12-26new | 聚合 | [查看](https://mp.weixin.qq.com/s/-fgk2ptQvHpxDnUmOERJpg) |
+
+### offerstar·金科服务
+
+| 岗位名称 | 类别 | 地点 | 发布时间 | 标签 | 链接 |
+|---------|------|------|---------|------|------|
+| 金科服务 2027届秋季校园招聘全国补录中 | - | 重庆全国 | 12-26new | 聚合 | [查看](https://mp.weixin.qq.com/s/2jYAydtxJNlkqresvYVEDg) |
 
 ## 📌 本次抓取到的存量岗位（不限岗位方向）
 
@@ -152,13 +170,13 @@
 - 数据科学家 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据分析师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据PDE工程师-数据产品方向 ｜ 产品、技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
+- 商业分析师 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - AI应用开发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 财务BP ｜ 职能 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 用户体验运营 ｜ 运营 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 大模型应用算法工程师-安全方向 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 风险策略工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 数据研发工程师 ｜ 技术 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
-- 商业分析师 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 用户产品经理 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - HR-人才培养与发展 ｜  ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 平台产品经理-商业产品 ｜ 产品 ｜  ｜  `全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
@@ -387,30 +405,16 @@
 - 【快Star】多模态大模型算法工程师-Keye-【可灵AI专项】 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 - 【快Star】大模型Agent算法工程师-短视频推荐方向 ｜ 技术 ｜  ｜  `快Star/全职` [查看](https://campus.kuaishou.cn/recruit/campus/e/#/campus/jobs?recruitSubProjectCodes=20271779425607)
 
-**小红书**
-
-- 【2027校招】数据仓库工程师-rednote ｜ 技术 ｜ 深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】AI视觉效果设计师（发布创意方向） ｜ 技术、设计 ｜ 北京市，深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】全栈工程师-直播业务 ｜ 技术 ｜ 深圳市，北京市，上海市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】机器学习框架工程师-搜广推方向 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】搜广推 × AI 应用工程师 ｜ 技术 ｜ 深圳市，北京市，上海市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】媒体网络研发工程师-CDN方向 ｜ 技术 ｜ 北京市，深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】视频编解码算法工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】Product Engineer-开发工程师-rednote国际化 ｜ 技术 ｜ 北京市，上海市，深圳市，新加坡 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【REDstar】搜广推 × AI 应用工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `REDstar 顶尖人才计划` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】社区搜索算法工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【2027校招】社区推荐算法工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `2027 校园招聘` [查看](https://job.xiaohongshu.com/campus/position)
-- 【REDstar】视频编解码算法工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `REDstar 顶尖人才计划` [查看](https://job.xiaohongshu.com/campus/position)
-- 【REDstar】机器学习框架工程师-搜广推方向 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `REDstar 顶尖人才计划` [查看](https://job.xiaohongshu.com/campus/position)
-- 【REDstar】社区搜索算法工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `REDstar 顶尖人才计划` [查看](https://job.xiaohongshu.com/campus/position)
-- 【REDstar】社区推荐算法工程师 ｜ 技术 ｜ 北京市，上海市，深圳市 ｜ 2026-12-22 `REDstar 顶尖人才计划` [查看](https://job.xiaohongshu.com/campus/position)
-
 **拼多多**
 
 - 运营管培生（区域业务） ｜ 运营、区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=e22c34bf-9ef6-431b-a739-a4e94387413d)
 - 仓配物流管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=b168e225-3034-4cac-8e3a-ea4aff372a67)
 - 质控管培生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=1502839e-a636-46a8-856f-071c2542f3b7)
 - HR培训生（区域业务） ｜ 区域业务 ｜ 全国多省区 ｜ 2026-09-14  [查看](https://careers.pddglobalhr.com/campus/grad/position/detail?id=64fe882f-b4b6-4b8c-9931-7b336b18e818)
+
+**offerstar·深圳市罗湖区教育局**
+
+- 罗湖教育面向2027年应届毕业生公开招聘教师129名 ｜  ｜ 深圳 ｜ 12-25 `聚合` [查看](https://mp.weixin.qq.com/s/AU8VlzzTEH_VPcFGCNq0FA)
 
 </details>
 

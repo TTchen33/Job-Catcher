@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "initialized": false,
   "target_cities": [
     "香港",
@@ -9,13 +9,15 @@
   "sources": {
     "京东": 91,
     "快手": 251,
-    "小红书": 203,
+    "小红书": 0,
     "拼多多": 10,
     "淘宝": 0,
     "offerstar": 20
   },
-  "errors": {},
-  "fetched": 575,
-  "matching": 364,
-  "new_matching": 3
+  "errors": {
+    "小红书": "ConnectionError: HTTPSConnectionPool(host='job.xiaohongshu.com', port=443): Max retries exceeded with url: /websiterecruit/position/pageQueryPosition (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='job.xiaohongshu.com', port=443): Read timed out. (read timeout=20)\"))"
+  },
+  "fetched": 372,
+  "matching": 352,
+  "new_matching": 5
 }
