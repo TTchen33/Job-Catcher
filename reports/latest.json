@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "initialized": false,
   "target_cities": [
     "香港",
@@ -8,14 +8,14 @@
   "filter_by_keywords": false,
   "sources": {
     "京东": 88,
-    "快手": 247,
-    "小红书": 165,
+    "快手": 246,
+    "小红书": 161,
     "拼多多": 10,
     "淘宝": 0,
     "offerstar": 20
   },
   "errors": {},
-  "fetched": 530,
-  "matching": 357,
-  "new_matching": 5
+  "fetched": 525,
+  "matching": 352,
+  "new_matching": 0
 }
